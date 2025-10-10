@@ -87,7 +87,7 @@ add_executable(gcd gcd.c)
 add_executable(hello hello.c)
 add_executable(mt-hello mt-hello.c)
 add_executable(symmetric symmetric.c)
-
+add_executable(simple_dsp simple_dsp.c) # Insert this command to line 90 
 #################################
 # Disassembly
 #################################
@@ -127,6 +127,7 @@ add_dump_target(mt-hello)
 add_dump_target(symmetric)
 
 
+add_dump_target(simple_dsp) # Insert this command to line 129
 # Add custom command to generate spiflash.img from spiflash.py
 add_custom_command(
     OUTPUT ${CMAKE_BINARY_DIR}/spiflash.img
@@ -139,3 +140,6 @@ add_custom_command(
 add_custom_target(spiflash_img ALL
     DEPENDS ${CMAKE_BINARY_DIR}/spiflash.img
 )
+
+#add_executable(simple_dsp simple_dsp.c)
+#add_dump_target(simple_dsp)
