@@ -87,7 +87,8 @@ add_executable(gcd gcd.c)
 add_executable(hello hello.c)
 add_executable(mt-hello mt-hello.c)
 add_executable(symmetric symmetric.c)
-add_executable(simple_dsp simple_dsp.c) # Insert this command to line 90 
+add_executable(sequential_workload sequential_workload.c) # Insert this command to line 90 
+add_executable(strided_workload strided_workload.c) # Insert this command to line 90 
 #################################
 # Disassembly
 #################################
@@ -127,7 +128,8 @@ add_dump_target(mt-hello)
 add_dump_target(symmetric)
 
 
-add_dump_target(simple_dsp) # Insert this command to line 129
+add_dump_target(sequential_workload) # Insert this command to line 129
+add_dump_target(strided_workload) # Insert this command to line 129
 # Add custom command to generate spiflash.img from spiflash.py
 add_custom_command(
     OUTPUT ${CMAKE_BINARY_DIR}/spiflash.img
